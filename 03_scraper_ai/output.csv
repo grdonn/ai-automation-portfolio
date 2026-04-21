@@ -1,0 +1,6 @@
+url,title,category,relevance,summary
+https://example.com/a1,OpenAI releases GPT-5 with 10x longer context,AI News,2,"OpenAI announced GPT-5 today, featuring a 10-million token context window and improved reasoning."
+https://example.com/a2,Introducing Acme Analytics 3.0,Product Launch,1,"We're excited to launch Acme Analytics 3.0, now with real-time dashboards, Slack alerts, and a new pricing tier at $49/month."
+https://example.com/a3,How to build a RAG pipeline in 30 minutes,Tutorial,4,"In this step-by-step tutorial, we'll walk through building a retrieval-augmented generation pipeline using Claude, Pinecone, and LlamaIndex."
+https://example.com/a4,Why most AI startups will fail in 2026,Opinion,1,I've seen dozens of AI companies raise millions only to burn out in a year.
+https://example.com/a5,Anthropic launches Claude 5 with agentic capabilities,AI News,3,"Anthropic unveiled Claude 5 today, with native tool use, long-running agent support, and improved coding benchmarks."
